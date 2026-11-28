@@ -611,7 +611,7 @@ export default function StartAProjectPage({ onNavigate: _onNavigate }: StartAPro
                     <Calendar className="w-3.5 h-3.5" />
                   </div>
                   <span className="text-[10.5px] font-mono font-bold uppercase tracking-wider text-[#0088CC]">
-                    15-Min Strategy Call
+                   Let’s Talk About Your Project
                   </span>
                 </div>
 
@@ -622,8 +622,7 @@ export default function StartAProjectPage({ onNavigate: _onNavigate }: StartAPro
               </div>
 
               <h4 className="text-base sm:text-lg font-bold text-[#0B132B] mb-2 leading-snug">
-                Schedule a 15-Minute Technical Consultation
-              </h4>
+           Schedule a Technical Consultation              </h4>
 
               <p className="text-xs sm:text-[13px] text-[#64748B] leading-relaxed font-normal mb-5">
                 Discuss your project roadmap, tech stack, architecture requirements, and budget estimate directly with our senior engineering leads.

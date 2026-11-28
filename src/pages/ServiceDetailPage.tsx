@@ -6,7 +6,6 @@ import {
   Layers,
   Sparkles,
   Wrench,
-  ShieldCheck,
 } from 'lucide-react';
 import {
   getServiceById,
@@ -358,8 +357,6 @@ export default function ServiceDetailPage({ serviceId, onNavigate }: ServiceDeta
 
             <div className="pt-4 border-t border-[#F1F5F9]">
               <div className="flex items-center gap-1.5 text-[11px] font-medium text-[#64748B] mb-3">
-                <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
-                <span>100% IP & Code Ownership</span>
               </div>
               <button
                 type="button"
